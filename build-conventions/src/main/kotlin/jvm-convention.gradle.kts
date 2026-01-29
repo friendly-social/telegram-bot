@@ -1,9 +1,7 @@
-import org.jetbrains.kotlin.gradle.dsl.*
-
 plugins {
     kotlin("jvm")
 }
 
 kotlin {
-    jvmToolchain(11)
+    jvmToolchain(25)
 }

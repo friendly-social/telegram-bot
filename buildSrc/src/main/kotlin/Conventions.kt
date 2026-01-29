@@ -22,19 +22,7 @@ val conventions: ConventionNamespace = ConventionNamespace()
  * (e.g., `jvm`, `multiplatform`, etc.).
  */
 class ConventionNamespace internal constructor(
-    val jvm: String = "jvm-convention",
-    val tests: String = "tests-convention",
-    val kover: String = "kover-convention",
-    val detekt: String = "detekt-convention",
-    val multiplatform: MultiplatformNamespace = MultiplatformNamespace(),
-)
-
-
-/**
- * Convention plugins used in Kotlin Multiplatform projects.
- */
-class MultiplatformNamespace internal constructor(
-    val core: String = "multiplatform-convention",
-    /** Convention plugin for setting up shared multiplatform libraries. */
-    val library: String = "multiplatform-library-convention",
+    val domain: String = "domain-convention",
+    val application: String = "application-convention",
+    val infrastructure: String = "infrastructure-convention",
 )

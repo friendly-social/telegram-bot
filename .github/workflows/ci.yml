@@ -4,9 +4,6 @@ on:
   push:
     branches:
       - main
-      - 'feature/**'
-      - 'bugfix/**'
-      - 'docs/**'
   pull_request:
     branches:
       - main
@@ -36,17 +33,17 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-gradle-
 
-      - name: Set up JDK 17
+      - name: Set up JDK 25
         uses: actions/setup-java@v3
         with:
-          distribution: 'temurin'
-          java-version: '17'
+          distribution: 'corretto'
+          java-version: '25'
 
       - name: Validate Gradle Wrapper
         uses: gradle/wrapper-validation-action@v2
 
-      - name: Run Unit Tests
-        run: ./gradlew jvmTest --no-daemon
+      - name: Run Tests
+        run: ./gradlew test --no-daemon
 
       - name: Run Detekt
         run: ./gradlew detekt --no-daemon
@@ -84,11 +81,11 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-gradle-
 
-      - name: Set up JDK 17
+      - name: Set up JDK 25
         uses: actions/setup-java@v3
         with:
           distribution: 'corretto'
-          java-version: '17'
+          java-version: '25'
 
       - name: Initialize CodeQL
         uses: github/codeql-action/init@v3

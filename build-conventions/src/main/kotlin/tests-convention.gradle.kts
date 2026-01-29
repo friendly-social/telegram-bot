@@ -1,15 +1,15 @@
 import org.gradle.accessors.dm.LibrariesForLibs
 
 plugins {
-    id("multiplatform-convention")
+    id("jvm-convention")
 }
 
 val libs = the<LibrariesForLibs>()
 
 dependencies {
-    commonTestImplementation(libs.kotlinx.coroutines.test)
-    commonTestImplementation(libs.kotlin.test)
-    "jvmTestImplementation"(libs.mockk)
+    implementation(libs.kotlinx.coroutines.test)
+    implementation(libs.kotlin.test)
+    implementation(libs.mockk)
 }
 
 tasks.withType<Test> {
