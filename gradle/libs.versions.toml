@@ -10,7 +10,7 @@ koin-annotations = "2.1.0"
 ksp = "2.3.4"
 kotlinx-datetime = "0.7.1"
 detekt = "1.23.8"
-kover = "0.9.4"
+kover = "0.9.6"
 h2-database = "2.4.240"
 turbine = "1.2.1"
 
